@@ -1,5 +1,6 @@
 # coding:utf-8
 import os
+import sys
 import PIL.Image as PImage
 from PIL import ImageFont, ImageDraw
 import cv2
@@ -162,3 +163,5 @@ def run():
 
     # root.iconbitmap(os.path.join(base_dir, 'ico.ico'))
     root.mainloop()
+
+run()
